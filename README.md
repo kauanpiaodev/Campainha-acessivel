@@ -27,7 +27,7 @@ O bot só pode enviar mensagens para quem falou com ele antes.
 
 ### 3. Descobrir o ID do chat
 - No navegador, acesse https://api.telegram.org/botSEU_TOKEN/getUpdates (trocando SEU_TOKEN pelo token real)
-- Procure no JSON o trecho "chat":{"id": ...}:
+- Procure no JSON o trecho "chat":{"id": ...}
 
 ### 4. Colocar token e ID no código
 No arquivo wifi-scan.ino, preencha as constantes:
