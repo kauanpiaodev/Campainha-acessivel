@@ -18,7 +18,7 @@ Você precisa de duas informações: o token do bot e o ID do chat para onde as 
 - Escolha um nome para o bot (ex.: Campainha Acessível).
 - Escolha um nome de usuário, que deve terminar em bot (ex.: minha_campainha_bot).
 - O BotFather responde com o token, no formato 123456789:ABCdefGHIjklMNOpqrSTUvwxYZ. Copie e guarde.
-- 
+  
 ### 2. Iniciar a conversa com o bot
 
 O bot só pode enviar mensagens para quem falou com ele antes.
