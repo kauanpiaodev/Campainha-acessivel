@@ -1,5 +1,10 @@
 # Campainha-acessivel
 Projeto de campainha acessível para deficientes auditivos, feito com ESP32, que notifica o celular do usuário via API do Telegram.
+## Integrantes do Grupo
+- Felipe Carvalho de Moura
+- Gustavo da Silva Silvestre
+- Kauan Alves Pião
+- Léo Caselato Vilaronga
 
 ## Como funciona
 1. O ESP32 conecta ao Wi-Fi (o LED verde indica conexão estabelecida).
