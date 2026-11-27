@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "author": "panggon buku",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-breadboard-half", "id": "bb1", "top": -137.4, "left": -35.6, "attrs": {} },
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": 71.9, "left": -14.6, "attrs": {} },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": -5.65,
+      "left": 28.8,
+      "attrs": { "value": "1000" }
+    },
+    {
+      "type": "wokwi-pushbutton-6mm",
+      "id": "btn1",
+      "top": -75.8,
+      "left": -15.2,
+      "rotate": 90,
+      "attrs": { "color": "green" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -128.4,
+      "left": 215,
+      "attrs": { "color": "green" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": -62.95,
+      "left": 152.2,
+      "rotate": 180,
+      "attrs": { "value": "1000" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": -128.4,
+      "left": 109.4,
+      "attrs": { "color": "red" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r3",
+      "top": -63.25,
+      "left": 48,
+      "attrs": { "value": "1000" }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": -62.1,
+      "left": -175.5,
+      "rotate": 270,
+      "attrs": { "volume": "0.1" }
+    }
+  ],
+  "connections": [
+    [ "esp:TX0", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX0", "$serialMonitor:TX", "", [] ],
+    [ "r1:2", "bb1:11b.h", "green", [ "v0" ] ],
+    [ "esp:GND.2", "bb1:bn.1", "black", [ "h-38.4", "v-162" ] ],
+    [ "esp:3V3", "bb1:tp.25", "red", [ "h182.1", "v-172.8", "h-1.6" ] ],
+    [ "bb1:11b.i", "bb1:bn.9", "black", [ "v0" ] ],
+    [ "bb1:5b.g", "esp:D4", "green", [ "h153.6", "v201.5" ] ],
+    [ "bb1:bn.15", "bb1:18t.e", "black", [ "v0" ] ],
+    [ "esp:D2", "bb1:27t.b", "blue", [ "h0" ] ],
+    [ "bb1:24t.c", "bb1:26t.b", "black", [ "v0" ] ],
+    [ "bb1:5b.f", "bb1:1t.e", "green", [ "v0" ] ],
+    [ "bb1:tp.1", "bb1:3t.a", "red", [ "v0" ] ],
+    [ "bb1:15t.b", "bb1:13t.c", "black", [ "v0" ] ],
+    [ "r1:1", "bb1:5b.h", "", [ "$bb" ] ],
+    [ "r2:1", "bb1:24t.d", "", [ "$bb" ] ],
+    [ "r2:2", "bb1:18t.d", "", [ "$bb" ] ],
+    [ "btn1:1.l", "bb1:3t.b", "", [ "$bb" ] ],
+    [ "btn1:2.l", "bb1:1t.b", "", [ "$bb" ] ],
+    [ "btn1:1.r", "bb1:3t.e", "", [ "$bb" ] ],
+    [ "btn1:2.r", "bb1:1t.e", "", [ "$bb" ] ],
+    [ "r3:1", "bb1:7t.d", "", [ "$bb" ] ],
+    [ "r3:2", "bb1:13t.d", "", [ "$bb" ] ],
+    [ "bb1:bn.5", "bb1:7t.e", "black", [ "v0" ] ],
+    [ "led1:A", "bb1:27t.a", "", [ "$bb" ] ],
+    [ "led1:C", "bb1:26t.a", "", [ "$bb" ] ],
+    [ "led2:A", "bb1:16t.a", "", [ "$bb" ] ],
+    [ "led2:C", "bb1:15t.a", "", [ "$bb" ] ],
+    [ "bb1:tp.2", "bz1:2", "red", [ "v0" ] ],
+    [ "bb1:bn.2", "bz1:1", "black", [ "v0" ] ],
+    [ "bb1:16t.b", "esp:D14", "gold", [ "v249.6", "h-163.2" ] ]
+  ],
+  "dependencies": {}
+}
